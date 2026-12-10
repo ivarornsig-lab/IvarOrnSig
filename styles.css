@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #181818;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+header p {
+    color: #bbbbbb;
+}
+
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #aaaaaa;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #222222;
+    border-bottom: 2px solid #cccccc;
+    padding-bottom: 10px;
+}
+
+.intro {
+    background-color: #e5e5e5;
+    text-align: center;
+    padding: 35px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.video {
+    width: 100%;
+}
+
+.video iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+audio {
+    width: 100%;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #bbbbbb;
+}
+
+footer a {
+    color: white;
+}
+.kort {
+    width: 100%;
+}
+
+.kort iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* hér ætla ég að vera alveg hreinskilin, notaði Ai til að hjálpa og skrifa skjástærðinar, kann þetta ekki alveg ennþá, vil nota hjálp gervigreindar með þetta*/
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 25px 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .video iframe {
+        height: 220px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    header h1 {
+        font-size: 35px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .video iframe {
+        height: 350px;
+    }
+
+}
+
+@media screen and (min-width: 901px) and (max-width: 1200px) {
+
+    main {
+        width: 90%;
+    }
+
+    .video iframe {
+        height: 400px;
+    }
+
+}
+
+
+@media screen and (min-width: 1201px) {
+
+    main {
+        max-width: 1100px;
+    }
+
+    .video iframe {
+        height: 450px;
+    }
+
+}
